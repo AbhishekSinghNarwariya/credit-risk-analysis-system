@@ -1,0 +1,4 @@
+venv/
+__pycache__/
+credit_risk.db
+credit_risk_report.pdf
