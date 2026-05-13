@@ -2,8 +2,12 @@ streamlit
 pandas
 numpy
 matplotlib
-xgboost
+plotly
 scikit-learn
+xgboost
+shap
+reportlab
 fastapi
 uvicorn
-requests
+
+
